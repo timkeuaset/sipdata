@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Pengiriman Data Sekolah",
+  "description": "A web application to manage and monitor school data submissions for Bondowoso Regency. It features an upload portal, a comprehensive dashboard with statistics and progress charts, and a filterable list of all schools.",
+  "requestFramePermissions": []
+}
